@@ -1,0 +1,8 @@
+dataset/
+data/
+.conda/
+test_images/
+outputs/demo_result.png
+__pycache__/
+*.pyc
+.vscode/
